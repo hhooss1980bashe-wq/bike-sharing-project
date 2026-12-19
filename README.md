@@ -136,3 +136,10 @@ The project history includes Codex-assisted work. The final integration also add
 [Notebook milestone](https://github.com/hhooss1980bashe-wq/softwareengineer/tree/v1.0-notebook) · [GUI milestone](https://github.com/hhooss1980bashe-wq/softwareengineer/tree/v2.0-gui) · [Project history](https://github.com/hhooss1980bashe-wq/bike-sharing-project/commits/main/) · [Releases](https://github.com/hhooss1980bashe-wq/softwareengineer/releases)
 
 The current analysis includes checks for time dependence and sparse cells. The calculator supports categorical events.
+
+## Slides 7–12 Summary (Probability, Sampling & Tests)
+- High demand (>= 5,000 rentals): 286 of 731 days (39.12% at or above, 60.88% below); 131 summer working days; 0 of 21 wet days reached 5,000.
+- Normal/draws check: 28.79% chance of exactly 3 high days in 7 draws with replacement; normal estimate for 1 high day is 39.91%.
+- 240-date sample: estimated mean 4,421.0/day (SE 53.47, 95% CI 4,316.2–4,525.8, covering historical mean 4,504.35).
+- Hypothesis tests (5%): Benchmark t (p = 0.00112) and Seasonal ANOVA (p = 2.79e-21) rejected; Welch t (p = 0.0841) and Season/day type (p = 0.5135) not rejected.
+- Correlations: Temperature strongest (Pearson r = 0.627, Spearman rho = 0.622); humidity (r = -0.101) and wind speed (r = -0.235) weaker.
