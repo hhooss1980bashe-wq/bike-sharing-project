@@ -391,6 +391,10 @@ def probability_calculator(df, unit):
     st.write(f"P(A and B) = {count_both} / {total} = {p_joint:.3%}")
     st.write(f"P(B) = {count_b:,} / {total:,} = {probability_b:.3%}")
     st.write(f"P(not B) = {probability_not_b:.3%}")
+    st.info(
+    f"Event A: {count_a} successful days out of {total} total days. "
+    f"Probability: {probability_a:.2%}"
+    )
 
     # Given B, only observations in B belong in the denominator.
     if count_b > 0:
