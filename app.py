@@ -555,6 +555,7 @@ def hypothesis_tests(df, day, unit, year, labels):
         group = st.selectbox("Factor", ["Season", "Weather", "mnth", "weekday"])
         summary = test_data.groupby(group)[metric].agg(["mean", "median", "std", "size"])
         st.dataframe(summary)
+        st.caption("Table includes mean, median, std, and sample size for each group.")
         null = "all group means are equal"
         parts = []
         for name, part in test_data.groupby(group):
