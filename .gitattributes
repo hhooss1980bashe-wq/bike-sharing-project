@@ -1,0 +1,4 @@
+*.pdf binary
+*.csv -text
+*.csv whitespace=cr-at-eol
+app.py linguist-language=Python linguist-detectable
