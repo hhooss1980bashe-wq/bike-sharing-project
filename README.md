@@ -6,9 +6,7 @@ Ahmed Hoshyar, Ronya Idris and Payam Kayfi
 
 We study completed Capital Bikeshare trips in Washington, DC, during 2011 and 2012. When did rentals peak, how did weather and the calendar relate to trips, and how accurately could 240 sampled dates estimate average demand?
 
-**[Open the live dashboard](https://dc-bike-sharing-demand.streamlit.app/)**
-
-The current Streamlit deployment uses the original repository.
+**[Open the live dashboard](https://htyc5kddgianppt9khe55e.streamlit.app/)**
 
 [Statistical notebook](analysis.ipynb) · [Dashboard code](app.py)
 
@@ -111,28 +109,20 @@ Changing the rental threshold leaves the share of wet dates unchanged at 21 / 73
 
 <!-- Codex-assisted example for issue #12. -->
 
-## Dashboard screenshots
+## Project files
 
-![Data explorer with daily trips and the four tabs](docs/explorer.jpg)
-
-![Daily rental histogram and dynamic interpretation](docs/histogram.jpg)
-
-## Files and verification
-
-The six-file project contains analysis.ipynb, app.py, requirements.txt, this README and the two original CSVs in dataset/. Extract it before opening the folder in PyCharm. The repository also includes screenshots, project links and [dashboard tests](tests/dashboard.py). In a full clone, run the following command after installing the requirements.
-
-    python tests/dashboard.py
+The repository contains the analysis notebook, Streamlit app, package requirements, and the original daily and hourly CSV files. Use the commands above to run the notebook and the dashboard locally.
 
 ## Team review and history
 
 | Team member | Selected work on GitHub |
 | --- | --- |
-| Ahmed Hoshyar | [Compare two demand thresholds](https://github.com/hhooss1980bashe-wq/softwareengineer/commit/52128ad) and [test the dashboard](https://github.com/hhooss1980bashe-wq/softwareengineer/pull/13) |
-| Ronya Idris | [Calculate the complement of event B](https://github.com/hhooss1980bashe-wq/softwareengineer/commit/7b769a9) and [explain wet-day probabilities](https://github.com/hhooss1980bashe-wq/softwareengineer/commit/f7e6c20) |
-| Payam Kayfi | [Add the median to the ANOVA group summary](https://github.com/hhooss1980bashe-wq/softwareengineer/pull/17) |
+| Ahmed Hoshyar | [Dataset and descriptive notebook](https://github.com/hhooss1980bashe-wq/bike-sharing-project/pull/1) |
+| Ronya Idris | [Streamlit dashboard upload](https://github.com/hhooss1980bashe-wq/bike-sharing-project/pull/3) |
+| Payam Kayfi | [Notebook probability review](https://github.com/hhooss1980bashe-wq/bike-sharing-project/pull/2) |
 
 The project history includes Codex-assisted work. The final integration also adds the median and sample standard deviation to the Welch table. Welch’s test compares means. The median and standard deviation help describe each group.
 
-[Notebook milestone](https://github.com/hhooss1980bashe-wq/softwareengineer/tree/v1.0-notebook) · [GUI milestone](https://github.com/hhooss1980bashe-wq/softwareengineer/tree/v2.0-gui) · [Project history](https://github.com/hhooss1980bashe-wq/bike-sharing-project/commits/main/) · [Releases](https://github.com/hhooss1980bashe-wq/softwareengineer/releases)
+[Notebook milestone](https://github.com/hhooss1980bashe-wq/bike-sharing-project/tree/v1.0-notebook) · [GUI milestone](https://github.com/hhooss1980bashe-wq/bike-sharing-project/tree/v2.0-gui) · [Project history](https://github.com/hhooss1980bashe-wq/bike-sharing-project/commits/main/) · [Releases](https://github.com/hhooss1980bashe-wq/bike-sharing-project/releases)
 
 The current analysis includes checks for time dependence and sparse cells. The calculator supports categorical events.
