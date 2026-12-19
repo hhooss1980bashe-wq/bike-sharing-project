@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.idea/
+*.tmp
+
+# Submitted separately by email
+/Bike_Sharing_Report.pdf
+/Bike_Sharing_Presentation.pptx
