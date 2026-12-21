@@ -633,7 +633,7 @@ def hypothesis_tests(df, day, unit, year, labels):
             f"{labels[metric]} and {labels[second]} show a {direction(statistic)} {test} association. Inspect the scatter plot for unusual values and curves."
         )
     st.caption(
-        "Exploratory only. Related dates and hours weaken independence. Repeated tests increase false positives. Association cannot establish cause ;verify sample size before drawing conclusions."
+        "Exploratory only. Related dates and hours weaken independence. Repeated tests increase false positives. Association cannot establish cause. Verify sample size before drawing conclusions."
     )
 
 
